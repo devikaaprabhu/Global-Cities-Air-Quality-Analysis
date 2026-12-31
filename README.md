@@ -39,6 +39,4 @@ SAS Programming Value-Added Programme, Department of Statistics, RCSS, Cochin.
 
 Data: [Global Cities Air Quality & Climate, Kaggle](https://www.kaggle.com/datasets/khairan7/global-cities-aqi-climate-2026). Values may be model estimates rather than station measurements.
 
-SAS Programming Value-Added Programme, Department of Statistics, RCSS, Cochin.
 
-**Devika A Prabhu**  |  [LinkedIn](https://www.linkedin.com/in/devika-a-prabhu-640179293/)
