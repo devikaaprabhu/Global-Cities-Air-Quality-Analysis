@@ -1,6 +1,7 @@
 # Statistical Analysis of Air Quality across Global Cities using SAS
 
 SAS Programming Value-Added Programme project, Department of Statistics, RCSS, Cochin.
+**Author:** Devika A Prabhu
 
 ## Overview
 Analysis of 48,383 daily records from 31 cities using SAS OnDemand for Academics.
@@ -24,4 +25,4 @@ one-way and Welch's ANOVA, and multiple linear regression.
 [Global Cities Air Quality & Climate, Kaggle](https://www.kaggle.com/datasets/khairan7/global-cities-aqi-climate-2026).
 Values may be model estimates rather than station measurements.
 
-**Author:** Devika A Prabhu
+
